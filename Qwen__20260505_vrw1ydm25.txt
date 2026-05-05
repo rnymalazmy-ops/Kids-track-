@@ -1,0 +1,12 @@
+src/
+├── utils/
+│   └── storage.js          ← دوال حفظ/جلب البيانات محلياً
+├── screens/
+│   ├── HomeScreen.js
+│   ├── ChildProfileScreen.js
+│   ├── AddObservationScreen.js
+│   ├── AnalysisScreen.js
+│   └── ReportsScreen.js
+└── navigation/
+    └── AppNavigator.js
+App.js

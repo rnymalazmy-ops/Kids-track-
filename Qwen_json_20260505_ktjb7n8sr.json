@@ -1,0 +1,22 @@
+{
+  "appName": "Molahazati Smart",
+  "home": "Home",
+  "reports": "Reports",
+  "addChild": "Add Child",
+  "childProfile": "Child Profile",
+  "behavioral": "Behavioral",
+  "educational": "Educational",
+  "social": "Social",
+  "note": "Write observation...",
+  "save": "Save",
+  "timeline": "Timeline",
+  "observations": "Observations",
+  "analysis": "Smart Analysis",
+  "totalObs": "Total Observations",
+  "mostFrequent": "Most Frequent Type",
+  "recommendation": "Recommendation",
+  "alertTitle": "Behavioral Alert",
+  "alertBody": "More than 3 behavioral notes in 2 days for {{name}}",
+  "lang_en": "English",
+  "lang_ar": "العربية"
+}

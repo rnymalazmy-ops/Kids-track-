@@ -1,0 +1,22 @@
+{
+  "appName": "ملاحظاتي الذكية",
+  "home": "الرئيسية",
+  "reports": "التقارير",
+  "addChild": "إضافة طفل",
+  "childProfile": "ملف الطفل",
+  "behavioral": "سلوكي",
+  "educational": "تعليمي",
+  "social": "اجتماعي",
+  "note": "اكتب الملاحظة...",
+  "save": "حفظ",
+  "timeline": "الخط الزمني",
+  "observations": "الملاحظات",
+  "analysis": "تحليل ذكي",
+  "totalObs": "إجمالي الملاحظات",
+  "mostFrequent": "النوع الأكثر تكراراً",
+  "recommendation": "التوصية",
+  "alertTitle": "تنبيه سلوكي",
+  "alertBody": "يوجد أكثر من 3 ملاحظات سلوكية خلال يومين للطفل {{name}}",
+  "lang_en": "English",
+  "lang_ar": "العربية"
+}

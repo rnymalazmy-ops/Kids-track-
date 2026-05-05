@@ -1,0 +1,1 @@
+npx expo install i18next react-i18next expo-localization expo-updates
